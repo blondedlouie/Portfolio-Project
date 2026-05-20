@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jiko Kuu — Cafe & Restaurant</title>
+    <link rel="icon" type="image/png" href="Pic/logo.jpg.jpg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="site-nav">
+      <a href="/" class="nav-logo">
+        <img
+          src="Pic/logo.jpg.jpg"
+          alt="Jiko Kuu Logo"
+          class="nav-logo-image"
+        />
+        <div>
+          <span class="nav-logo-name">Jiko Kuu</span>
+          <span class="nav-logo-tagline">Cafe & Restaurant</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="#locations">Locations</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="reserveBtn" class="nav-cta">Reserve a Table</button>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Hero -->
+    <section id="hero">
+      <div class="hero-content">
+        <span class="hero-eyebrow">Authentic Kenyan Cuisine</span>
+        <h1>Welcome to<br /><em>Jiko Kuu</em></h1>
+        <p>
+          Named after the heart of the home — the great kitchen. We serve
+          soul-warming Kenyan meals crafted from time-honored recipes, using the
+          finest local ingredients.
+        </p>
+        <div class="hero-actions">
+          <button id="bookTableBtn" class="btn-primary">Book a Table</button>
+          <a href="menu.html"
+            ><button class="btn-outline">Explore Menu</button></a
+          >
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="./Pic/food.jpg" alt="Delicious Kenyan Food" />
+      </div>
+    </section>
+
+    <!-- Featured Menu -->
+    <section id="menu">
+      <div class="section-header">
+        <span class="section-eyebrow">What We Serve</span>
+        <h2
+          style="
+            font-family: &quot;Cormorant Garamond&quot;, serif;
+            font-size: 42px;
+            font-weight: 600;
+            color: var(--charcoal);
+          "
+        >
+          Featured Menu
+        </h2>
+        <p class="section-subtitle">
+          A taste of our most-loved dishes, made with care and authentic Kenyan
+          flavors.
+        </p>
+      </div>
+      <div class="menu-container">
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img src="./Pic/nyama.jpg" alt="Nyama Choma" class="menu-image" />
+          </div>
+          <div class="menu-box-body">
+            <h3>Nyama Choma</h3>
+            <p>Grilled meat served with kachumbari and ugali.</p>
+            <span class="menu-price">KSh 850</span>
+            <button class="order-btn" data-item="Nyama Choma">
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img src="./Pic/ugali.jpg" alt="Ugali" class="menu-image" />
+          </div>
+          <div class="menu-box-body">
+            <h3>Ugali & Sukuma Wiki</h3>
+            <p>A staple made from maize flour, served with sukuma wiki.</p>
+            <span class="menu-price">KSh 350</span>
+            <button class="order-btn" data-item="Ugali">Add to Order</button>
+          </div>
+        </div>
+
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img src="./Pic/chapo.jpg" alt="Chapati" class="menu-image" />
+          </div>
+          <div class="menu-box-body">
+            <h3>Chapati</h3>
+            <p>Soft, flaky flatbread perfect for scooping up stews.</p>
+            <span class="menu-price">KSh 120</span>
+            <button class="order-btn" data-item="Chapati">Add to Order</button>
+          </div>
+        </div>
+
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img src="./Pic/fish.jpg" alt="Samaki wa Nazi" class="menu-image" />
+          </div>
+          <div class="menu-box-body">
+            <h3>Samaki wa Nazi</h3>
+            <p>Authentic coastal fish with a rich, flavorful coconut sauce.</p>
+            <span class="menu-price">KSh 750</span>
+            <button class="order-btn" data-item="Samaki wa Nazi">
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img
+              src="./Pic/mango-mustard.png"
+              alt="Mango Mustard Grilled Fish"
+              class="menu-image"
+            />
+          </div>
+          <div class="menu-box-body">
+            <h3>Mango Mustard Fish</h3>
+            <p>Perfectly grilled fillet with tangy mango and zesty mustard.</p>
+            <span class="menu-price">KSh 820</span>
+            <button class="order-btn" data-item="Mango Mustard Grilled Fish">
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img
+              src="./Pic/butter-curry-chicken.jpg"
+              alt="Butter Curry Chicken"
+              class="menu-image"
+            />
+          </div>
+          <div class="menu-box-body">
+            <h3>Butter Curry Chicken</h3>
+            <p>
+              Tender chicken in a velvety tomato sauce with aromatic spices.
+            </p>
+            <span class="menu-price">KSh 780</span>
+            <button class="order-btn" data-item="Butter Curry Chicken">
+              Add to Order
+            </button>
+          </div>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 2.5rem">
+        <a href="menu.html"
+          ><button class="btn-primary">View Full Menu</button></a
+        >
+      </div>
+    </section>
+
+    <!-- Locations -->
+    <section id="locations">
+      <span
+        class="section-eyebrow"
+        style="display: block; text-align: center; margin-bottom: 0.5rem"
+        >Find Us</span
+      >
+      <h2>Our Locations</h2>
+      <div class="locations-container">
+        <div class="location-box">
+          <h3>CBD Branch</h3>
+          <p><strong>Address:</strong> Moi Avenue, CBD</p>
+          <p><strong>Phone:</strong> (123) 456-7890</p>
+          <p><strong>Hours:</strong> Mon–Sun: 11am – 10pm</p>
+          <a
+            href="https://www.google.com/maps/dir/?api=1&destination=Moi+Avenue+Nairobi+CBD"
+            target="_blank"
+            rel="noopener"
+          >
+            <button class="cta-button">📍 Get Directions</button>
+          </a>
+        </div>
+
+        <div class="location-box">
+          <h3>Westlands Branch</h3>
+          <p><strong>Address:</strong> Sarit Center, Westlands</p>
+          <p><strong>Phone:</strong> (123) 456-7891</p>
+          <p><strong>Hours:</strong> Mon–Sun: 11am – 10pm</p>
+          <a
+            href="https://www.google.com/maps/dir/?api=1&destination=Sarit+Centre+Westlands+Nairobi"
+            target="_blank"
+            rel="noopener"
+          >
+            <button class="cta-button">📍 Get Directions</button>
+          </a>
+        </div>
+
+        <div class="location-box">
+          <h3>Thika Branch</h3>
+          <p><strong>Address:</strong> Thika Town, Thika</p>
+          <p><strong>Phone:</strong> (123) 456-7891</p>
+          <p><strong>Hours:</strong> Mon–Sun: 11am – 10pm</p>
+          <a
+            href="https://www.google.com/maps/dir/?api=1&destination=Thika+Town+Kenya"
+            target="_blank"
+            rel="noopener"
+          >
+            <button class="cta-button">📍 Get Directions</button>
+          </a>
+        </div>
+
+        <div class="location-box">
+          <h3>Kilimani Branch</h3>
+          <p><strong>Address:</strong> Junction Mall, Kilimani</p>
+          <p><strong>Phone:</strong> (123) 456-7891</p>
+          <p><strong>Hours:</strong> Mon–Sun: 11am – 10pm</p>
+          <a
+            href="https://www.google.com/maps/dir/?api=1&destination=The+Junction+Mall+Kilimani+Nairobi"
+            target="_blank"
+            rel="noopener"
+          >
+            <button class="cta-button">📍 Get Directions</button>
+          </a>
+        </div>
+
+        <div class="location-box">
+          <h3>Ruiru Branch</h3>
+          <p><strong>Address:</strong> Ruiru Business Center, Ruiru</p>
+          <p><strong>Phone:</strong> (123) 456-7891</p>
+          <p><strong>Hours:</strong> Mon–Sun: 11am – 10pm</p>
+          <a
+            href="https://www.google.com/maps/dir/?api=1&destination=Ruiru+Town+Kenya"
+            target="_blank"
+            rel="noopener"
+          >
+            <button class="cta-button">📍 Get Directions</button>
+          </a>
+        </div>
+
+        <div class="location-box">
+          <h3>Syokimau Branch</h3>
+          <p><strong>Address:</strong> Katani Road, Katani</p>
+          <p><strong>Phone:</strong> (123) 456-7891</p>
+          <p><strong>Hours:</strong> Mon–Sun: 11am – 10pm</p>
+          <a
+            href="https://www.google.com/maps/dir/?api=1&destination=Syokimau+Katani+Road+Nairobi"
+            target="_blank"
+            rel="noopener"
+          >
+            <button class="cta-button">📍 Get Directions</button>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Get In Touch</h2>
+      <div class="contact-info-container">
+        <div class="info-item">
+          <span class="info-icon">📍</span>
+          <div class="info-content">
+            <h4>Locations</h4>
+            <p>CBD Branch: Moi Avenue</p>
+            <p>Kilimani: Junction Mall</p>
+            <p>Westlands: Sarit Center</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <span class="info-icon">📞</span>
+          <div class="info-content">
+            <h4>Phone</h4>
+            <p>CBD: (254) 79638-9201</p>
+            <p>Kilimani: (254) 79638-9201</p>
+            <p>Westlands: (254) 79638-9201</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <span class="info-icon">✉️</span>
+          <div class="info-content">
+            <h4>Email</h4>
+            <p><a href="mailto:info@jikokuu.com">info@jikokuu.com</a></p>
+            <p>
+              <a href="mailto:reservations@jikokuu.com"
+                >reservations@jikokuu.com</a
+              >
+            </p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <span class="info-icon">🕐</span>
+          <div class="info-content">
+            <h4>Hours</h4>
+            <p>Mon – Thu: 11am – 10pm</p>
+            <p>Fri – Sat: 11am – 11pm</p>
+            <p>Sunday: 12pm – 10pm</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer class="site-footer">
+        <div class="footer-container">
+          <div class="footer-column brand-column">
+            <h3>Jiko Kuu</h3>
+            <p>
+              Good food, great coffee, and even better company. Your destination
+              for authentic Kenyan flavors and warm hospitality.
+            </p>
+          </div>
+
+          <div class="footer-column links-column">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="index.html#hero">About Us</a></li>
+              <li><a href="menu.html">Our Menu</a></li>
+              <li><a href="index.html#locations">Our Stores</a></li>
+              <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column contact-column">
+            <h4>Get In Touch</h4>
+            <p>Sarit Centre, Westlands, Nairobi</p>
+            <p>Moi Avenue, CBD, Nairobi</p>
+            <br />
+            <p>
+              <strong style="color: rgba(255, 255, 255, 0.8)">Email:</strong>
+              info@jikokuu.cafe
+            </p>
+            <p>
+              <strong style="color: rgba(255, 255, 255, 0.8)">Phone:</strong>
+              +254 796 389 201
+            </p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Jiko Kuu. All rights reserved.</p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Cookie Settings</a>
+          </div>
+        </div>
+      </footer>
+    </section>
+
+    <!-- Reservation Modal -->
+    <div id="reservationModal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Reserve a Table</h2>
+          <p>Book via WhatsApp in seconds</p>
+        </div>
+        <div class="modal-body">
+          <form id="reservationForm">
+            <label for="resDate">📅 Date</label>
+            <input type="date" id="resDate" required />
+
+            <label for="resTime">🕒 Preferred Time</label>
+            <select id="resTime" required>
+              <option value="" disabled selected>Select a time</option>
+              <option value="09:00 AM">09:00 AM</option>
+              <option value="12:00 PM">12:00 PM</option>
+              <option value="06:00 PM">06:00 PM</option>
+              <option value="08:00 PM">08:00 PM</option>
+            </select>
+
+            <label for="resParty">👥 Party Size</label>
+            <select id="resParty" required>
+              <option value="" disabled selected>How many guests?</option>
+              <option value="1 Person">1 Person</option>
+              <option value="2 People">2 People</option>
+              <option value="4 People">4 People</option>
+              <option value="6+ People">6+ People</option>
+            </select>
+
+            <div class="modal-buttons">
+              <button type="button" id="closeModalBtn" class="btn-cancel">
+                Cancel
+              </button>
+              <button type="submit" class="btn-whatsapp">
+                📲 Book via WhatsApp
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cart Button -->
+    <button id="viewCartBtn" class="floating-cart-btn">
+      🛒 Cart (<span id="cartCount">0</span>)
+    </button>
+
+    <!-- Cart Modal -->
+    <div id="cartModal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Your Order</h2>
+          <p>Review items before ordering</p>
+        </div>
+        <div class="modal-body">
+          <ul id="cartItemsList" class="cart-list"></ul>
+          <div class="modal-buttons">
+            <button type="button" id="closeCartBtn" class="btn-cancel">
+              Keep Browsing
+            </button>
+            <button type="button" id="whatsappOrderBtn" class="btn-whatsapp">
+              📲 Order via WhatsApp
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

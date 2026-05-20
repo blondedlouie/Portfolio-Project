@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu — Jiko Kuu</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="site-nav">
+      <a href="/" class="nav-logo">
+        <div class="nav-logo-icon">Jk</div>
+        <div>
+          <span class="nav-logo-name">Jiko Kuu</span>
+          <span class="nav-logo-tagline">Cafe & Restaurant</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="index.html#locations">Locations</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <button id="reserveBtn" class="nav-cta">Reserve a Table</button>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <section id="menu">
+      <div class="section-header">
+        <span class="section-eyebrow">Full Menu</span>
+        <h2
+          style="
+            font-family: &quot;Cormorant Garamond&quot;, serif;
+            font-size: 42px;
+            font-weight: 600;
+            color: var(--charcoal);
+          "
+        >
+          Our Menu
+        </h2>
+        <p class="section-subtitle">
+          Carefully crafted selections of food and beverages made with the
+          finest ingredients.
+        </p>
+      </div>
+
+      <!-- Breakfasts -->
+      <h2 class="menu-category-title">Classic Breakfasts</h2>
+      <div class="menu-container">
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img
+              src="./Pic/southwestern-sunrise-omelette-.jpg"
+              alt="Southwestern Sunrise Omelette"
+              class="menu-image"
+            />
+          </div>
+          <div class="menu-box-body">
+            <h3>Southwestern Sunrise Omelette</h3>
+            <p>
+              Omelette filled with southwestern chicken, beans, corn, peppers,
+              cheddar & coriander. Served with nachos, guacamole and roasted
+              tomato salsa.
+            </p>
+            <span class="menu-price">KSh 650</span>
+            <button class="order-btn" data-item="Southwestern Sunrise Omelette">
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img
+              src="./Pic/french-toast.jpg"
+              alt="French Toast"
+              class="menu-image"
+            />
+          </div>
+          <div class="menu-box-body">
+            <h3>French Toast</h3>
+            <p>
+              Soft, fluffy bread soaked in a vanilla-infused egg mixture, served
+              with maple syrup.
+            </p>
+            <span class="menu-price">KSh 480</span>
+            <button class="order-btn" data-item="French Toast">
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img
+              src="./Pic/eggs-_-toast.jpg"
+              alt="Eggs and Toast"
+              class="menu-image"
+            />
+          </div>
+          <div class="menu-box-body">
+            <h3>Eggs and Toast</h3>
+            <p>Scrambled eggs served with toasted bread and butter.</p>
+            <span class="menu-price">KSh 380</span>
+            <button class="order-btn" data-item="Eggs and Toast">
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img src="./Pic/Pancakes.jpg" alt="Pancakes" class="menu-image" />
+          </div>
+          <div class="menu-box-body">
+            <h3>Pancakes</h3>
+            <p>Fluffy pancakes served with maple syrup and fresh berries.</p>
+            <span class="menu-price">KSh 450</span>
+            <button class="order-btn" data-item="Pancakes">Add to Order</button>
+          </div>
+        </div>
+
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img
+              src="./Pic/sunny-sombrero.png"
+              alt="Sunny Sombrero"
+              class="menu-image"
+            />
+          </div>
+          <div class="menu-box-body">
+            <h3>Sunny Sombrero</h3>
+            <p>
+              A warm wrap with roasted tomato salsa, spicy Mexican scrambled
+              eggs, guacamole and tomato-onion salsa.
+            </p>
+            <span class="menu-price">KSh 600</span>
+            <button class="order-btn" data-item="Sunny Sombrero">
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img
+              src="./Pic/the-nairobian.jpg"
+              alt="The Nairobian"
+              class="menu-image"
+            />
+          </div>
+          <div class="menu-box-body">
+            <h3>The Nairobian</h3>
+            <p>
+              Our signature chapati with kachumbari scrambled eggs, two
+              sausages, and tender boiled sweet potato.
+            </p>
+            <span class="menu-price">KSh 550</span>
+            <button class="order-btn" data-item="The Nairobian">
+              Add to Order
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Starters -->
+      <h2 class="menu-category-title">Starters</h2>
+      <div class="menu-container">
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img
+              src="./Pic/creamy-butternut-soup.jpg"
+              alt="Creamy Butternut Soup"
+              class="menu-image"
+            />
+          </div>
+          <div class="menu-box-body">
+            <h3>Creamy Butternut Soup</h3>
+            <p>
+              Butternut soup infused with aromatic ginger. Served with warm
+              garlic bread.
+            </p>
+            <span class="menu-price">KSh 420</span>
+            <button class="order-btn" data-item="Creamy Butternut Soup">
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img
+              src="./Pic/art-wings-large.jpg"
+              alt="Jiko Wings"
+              class="menu-image"
+            />
+          </div>
+          <div class="menu-box-body">
+            <h3>Jiko Wings</h3>
+            <p>
+              Crispy on the outside, tender and juicy on the inside. Tossed in
+              your choice of flavorful sauces.
+            </p>
+            <span class="menu-price">KSh 680</span>
+            <button class="order-btn" data-item="Jiko Wings">
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img
+              src="./Pic/cheesy-garlic-bread.jpg"
+              alt="Cheesy Garlic Bread"
+              class="menu-image"
+            />
+          </div>
+          <div class="menu-box-body">
+            <h3>Cheesy Garlic Bread</h3>
+            <p>
+              Crispy on the outside, soft inside, infused with aromatic garlic
+              butter.
+            </p>
+            <span class="menu-price">KSh 320</span>
+            <button class="order-btn" data-item="Cheesy Garlic Bread">
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img
+              src="./Pic/chicken-soup.jpg"
+              alt="Chicken Soup"
+              class="menu-image"
+            />
+          </div>
+          <div class="menu-box-body">
+            <h3>Chicken Soup</h3>
+            <p>
+              Light oriental broth with chicken, sweet corn, egg drop, coriander
+              & ginger. Served with garlic bread.
+            </p>
+            <span class="menu-price">KSh 450</span>
+            <button class="order-btn" data-item="Chicken Soup">
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img
+              src="./Pic/home-fries.jpg"
+              alt="Home Fries"
+              class="menu-image"
+            />
+          </div>
+          <div class="menu-box-body">
+            <h3>Home Fries</h3>
+            <p>
+              Sautéed potatoes tossed in a chilli, butter and fried onions
+              sauce.
+            </p>
+            <span class="menu-price">KSh 300</span>
+            <button class="order-btn" data-item="Home Fries">
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img
+              src="./Pic/southwestern-fries.jpg"
+              alt="Southwestern Fries"
+              class="menu-image"
+            />
+          </div>
+          <div class="menu-box-body">
+            <h3>Southwestern Fries</h3>
+            <p>
+              Crispy fries topped with a blend of southwestern spices and melted
+              cheese.
+            </p>
+            <span class="menu-price">KSh 350</span>
+            <button class="order-btn" data-item="Southwestern Fries">
+              Add to Order
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lunch & Dinner -->
+      <h2 class="menu-category-title">Lunch & Dinner</h2>
+      <div class="menu-container">
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img
+              src="./Pic/butter-curry-chicken.jpg"
+              alt="Butter Curry Chicken"
+              class="menu-image"
+            />
+          </div>
+          <div class="menu-box-body">
+            <h3>Butter Curry Chicken</h3>
+            <p>
+              Tender chicken in a rich and creamy butter curry sauce, served
+              with steamed rice.
+            </p>
+            <span class="menu-price">KSh 780</span>
+            <button class="order-btn" data-item="Butter Curry Chicken">
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img
+              src="./Pic/steak-of-the-day.jpg"
+              alt="Steak of the Day"
+              class="menu-image"
+            />
+          </div>
+          <div class="menu-box-body">
+            <h3>Steak of the Day</h3>
+            <p>
+              Finest cuts of beef, perfectly grilled to your liking with
+              seasonal vegetables.
+            </p>
+            <span class="menu-price">KSh 1,200</span>
+            <button class="order-btn" data-item="Steak of the Day">
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img
+              src="./Pic/mango-mustard.jpg"
+              alt="Mango Mustard Glaze"
+              class="menu-image"
+            />
+          </div>
+          <div class="menu-box-body">
+            <h3>Mango Mustard Glaze</h3>
+            <p>
+              Sweet and tangy glaze with fresh mango and mustard, on grilled
+              chicken or fish.
+            </p>
+            <span class="menu-price">KSh 820</span>
+            <button class="order-btn" data-item="Mango Mustard Glaze">
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img
+              src="./Pic/umami-beef.jpg"
+              alt="Umami Beef"
+              class="menu-image"
+            />
+          </div>
+          <div class="menu-box-body">
+            <h3>Umami Beef</h3>
+            <p>
+              Premium beef seasoned with umami-rich ingredients, served with
+              roasted vegetables.
+            </p>
+            <span class="menu-price">KSh 950</span>
+            <button class="order-btn" data-item="Umami Beef">
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img
+              src="./Pic/silk-route-noodles-veg.jpg"
+              alt="Silk Route Noodles"
+              class="menu-image"
+            />
+          </div>
+          <div class="menu-box-body">
+            <h3>
+              Silk Route Noodles
+              <span
+                style="
+                  font-size: 11px;
+                  color: var(--gold);
+                  font-family: &quot;Inter&quot;, sans-serif;
+                  font-weight: 500;
+                "
+                >Vegan</span
+              >
+            </h3>
+            <p>
+              Stir-fried noodles with spices and fresh vegetables, with pickled
+              radish.
+            </p>
+            <span class="menu-price">KSh 580</span>
+            <button class="order-btn" data-item="Silk Route Noodles (Vegan)">
+              Add to Order
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-box">
+          <div class="menu-image-wrap">
+            <img
+              src="./Pic/slow-cooked-bbq-beef.jpg"
+              alt="Slow-Cooked BBQ Beef"
+              class="menu-image"
+            />
+          </div>
+          <div class="menu-box-body">
+            <h3>Slow-Cooked BBQ Beef</h3>
+            <p>
+              Tender, juicy beef slow-cooked in smoky BBQ sauce. Served with
+              coleslaw and cornbread.
+            </p>
+            <span class="menu-price">KSh 980</span>
+            <button class="order-btn" data-item="Slow-Cooked BBQ Beef">
+              Add to Order
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation Modal -->
+    <div id="reservationModal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Reserve a Table</h2>
+          <p>Book via WhatsApp in seconds</p>
+        </div>
+        <div class="modal-body">
+          <form id="reservationForm">
+            <label for="resDate">📅 Date</label>
+            <input type="date" id="resDate" required />
+            <label for="resTime">🕒 Preferred Time</label>
+            <select id="resTime" required>
+              <option value="" disabled selected>Select a time</option>
+              <option value="09:00 AM">09:00 AM</option>
+              <option value="12:00 PM">12:00 PM</option>
+              <option value="06:00 PM">06:00 PM</option>
+              <option value="08:00 PM">08:00 PM</option>
+            </select>
+            <label for="resParty">👥 Party Size</label>
+            <select id="resParty" required>
+              <option value="" disabled selected>How many guests?</option>
+              <option value="1 Person">1 Person</option>
+              <option value="2 People">2 People</option>
+              <option value="4 People">4 People</option>
+              <option value="6+ People">6+ People</option>
+            </select>
+            <div class="modal-buttons">
+              <button type="button" id="closeModalBtn" class="btn-cancel">
+                Cancel
+              </button>
+              <button type="submit" class="btn-whatsapp">
+                📲 Book via WhatsApp
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <button id="viewCartBtn" class="floating-cart-btn">
+      🛒 Cart (<span id="cartCount">0</span>)
+    </button>
+
+    <div id="cartModal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Your Order</h2>
+          <p>Review items before ordering</p>
+        </div>
+        <div class="modal-body">
+          <ul id="cartItemsList" class="cart-list"></ul>
+          <div class="modal-buttons">
+            <button type="button" id="closeCartBtn" class="btn-cancel">
+              Keep Browsing
+            </button>
+            <button type="button" id="whatsappOrderBtn" class="btn-whatsapp">
+              📲 Order via WhatsApp
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
